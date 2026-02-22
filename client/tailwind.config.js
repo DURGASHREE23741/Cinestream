@@ -7,9 +7,9 @@ export default {
         sans: ['Outfit', 'system-ui', 'sans-serif'],
       },
       colors: {
-        'netflix-bg': '#141414',
-        'netflix-red': '#e50914',
-        'netflix-input': 'rgba(30, 30, 30, 0.95)',
+        'cinestream-bg': '#141414',
+        'cinestream-red': '#e50914',
+        'cinestream-input': 'rgba(30, 30, 30, 0.95)',
       },
     },
   },

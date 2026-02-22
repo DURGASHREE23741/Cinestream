@@ -31,10 +31,10 @@
 
 ---
 
-## Frontend on Vercel
+## Frontend on Vercel (CineStream – client-only)
 
 1. **Create project**
-   - Import repo, set root to `client`.
+   - Import repo, set **Root Directory** to `client`.
 
 2. **Build**
    - Framework: Vite.
@@ -42,10 +42,13 @@
    - Output directory: `dist`.
 
 3. **Environment variable**
-   - `VITE_API_URL` = `https://YOUR-RENDER-SERVICE.onrender.com/api`  
-     (your Render backend URL + `/api`).
+   - `VITE_OMDB_API_KEY` = your OMDB API key (get one at https://www.omdbapi.com/apikey.aspx).  
+   - Optional: `VITE_API_URL` if you use the backend (e.g. `https://YOUR-RENDER-SERVICE.onrender.com/api`).
 
-4. Deploy. Note the frontend URL.
+4. **SPA routing (fix 404 on refresh/direct URL)**
+   - The repo includes `client/vercel.json` with rewrites so all routes serve `index.html`. No extra config needed.
+
+5. Deploy. Note the frontend URL.
 
 ---
 

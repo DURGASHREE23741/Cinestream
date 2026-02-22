@@ -40,7 +40,7 @@ export default function Home() {
   }, [fetchMovies]);
 
   return (
-    <div className="min-h-screen bg-netflix-bg">
+    <div className="min-h-screen bg-cinestream-bg">
       <Navbar showSearch searchValue={search} onSearchChange={setSearch} />
       <main className="pt-20 pb-12 px-4 md:px-8">
         <div className="max-w-7xl mx-auto">

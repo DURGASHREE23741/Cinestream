@@ -10,7 +10,7 @@ function ProtectedRoute({ children }) {
   const { user, loading } = useAuth();
   if (loading) {
     return (
-      <div className="min-h-screen bg-netflix-bg flex items-center justify-center">
+      <div className="min-h-screen bg-cinestream-bg flex items-center justify-center">
         <Loader className="min-h-[200px]" />
       </div>
     );

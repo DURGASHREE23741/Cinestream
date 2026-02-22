@@ -7,7 +7,7 @@ export default function MovieCard({ movie }) {
   return (
     <Link
       to={`/movie/${id}`}
-      className="group block w-full min-w-[140px] max-w-[180px] shrink-0 overflow-hidden rounded-lg transition transform duration-300 hover:scale-105 hover:z-10 focus:outline-none focus:ring-2 focus:ring-netflix-red"
+      className="group block w-full min-w-[140px] max-w-[180px] shrink-0 overflow-hidden rounded-lg transition transform duration-300 hover:scale-105 hover:z-10 focus:outline-none focus:ring-2 focus:ring-cinestream-red"
     >
       <div className="relative aspect-[2/3] overflow-hidden rounded-lg bg-gray-900 shadow-lg ring-1 ring-white/5">
         <img

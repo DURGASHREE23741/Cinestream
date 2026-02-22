@@ -28,7 +28,7 @@ export default function MovieDetails() {
   const poster = movie?.Poster && movie.Poster !== 'N/A' ? movie.Poster : 'https://placehold.co/300x450/1a1a1a/666?text=No+Poster';
 
   return (
-    <div className="min-h-screen bg-netflix-bg">
+    <div className="min-h-screen bg-cinestream-bg">
       <Navbar />
       <main className="pt-20 pb-12 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
@@ -40,7 +40,7 @@ export default function MovieDetails() {
               <button
                 type="button"
                 onClick={() => navigate('/home')}
-                className="rounded bg-netflix-red px-4 py-2 text-white hover:bg-red-600"
+                className="rounded bg-cinestream-red px-4 py-2 text-white hover:bg-red-600"
               >
                 Back to Home
               </button>
@@ -84,7 +84,7 @@ export default function MovieDetails() {
                 <button
                   type="button"
                   onClick={() => navigate('/home')}
-                  className="mt-8 rounded bg-netflix-red px-6 py-2.5 font-semibold text-white hover:bg-red-600 transition"
+                  className="mt-8 rounded bg-cinestream-red px-6 py-2.5 font-semibold text-white hover:bg-red-600 transition"
                 >
                   Back to Home
                 </button>

@@ -1,7 +1,7 @@
 import { createContext, useContext, useState, useEffect } from 'react';
 
-const STORAGE_USERS = 'netflix_users';
-const STORAGE_USER = 'netflix_user';
+const STORAGE_USERS = 'cinestream_users';
+const STORAGE_USER = 'cinestream_user';
 
 const AuthContext = createContext(null);
 
