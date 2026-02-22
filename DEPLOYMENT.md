@@ -33,22 +33,32 @@
 
 ## Frontend on Vercel (CineStream – client-only)
 
-1. **Create project**
-   - Import repo, set **Root Directory** to `client`.
+Use **one** of these two setups. Wrong **Root Directory** or **Output Directory** causes 404.
 
-2. **Build**
-   - Framework: Vite.
-   - Build command: `npm run build`.
-   - Output directory: `dist`.
+### Option A – Deploy from repo root (recommended)
 
-3. **Environment variable**
-   - `VITE_OMDB_API_KEY` = your OMDB API key (get one at https://www.omdbapi.com/apikey.aspx).  
-   - Optional: `VITE_API_URL` if you use the backend (e.g. `https://YOUR-RENDER-SERVICE.onrender.com/api`).
+1. **Import** the repo. Do **not** set a Root Directory (leave it empty / use repo root).
+2. **Build & Output** (Settings → General → Build & Development Settings):
+   - **Build Command:** leave default or `npm run build`
+   - **Output Directory:** `client/dist`
+   - **Install Command:** `cd client && npm install`
+3. **Environment variable:** `VITE_OMDB_API_KEY` = your OMDB API key (https://www.omdbapi.com/apikey.aspx).
+4. Root `vercel.json` and root `package.json` handle the build and SPA rewrites. Deploy.
 
-4. **SPA routing (fix 404 on refresh/direct URL)**
-   - The repo includes `client/vercel.json` with rewrites so all routes serve `index.html`. No extra config needed.
+### Option B – Deploy from `client` folder
 
-5. Deploy. Note the frontend URL.
+1. **Import** the repo. Set **Root Directory** to **`client`** (edit and type `client`, save).
+2. **Build & Output:**
+   - **Framework Preset:** Vite
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist` (must be exactly `dist`)
+3. **Environment variable:** `VITE_OMDB_API_KEY` = your OMDB API key.
+4. `client/vercel.json` provides SPA rewrites. Deploy.
+
+### If you still get 404
+
+- In Vercel → Project → **Settings** → **General** → **Build & Development Settings**, confirm **Output Directory** is either `client/dist` (Option A) or `dist` (Option B).
+- Trigger a **new deployment** (Deployments → ⋮ on latest → Redeploy).
 
 ---
 
